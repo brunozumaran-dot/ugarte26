@@ -1,0 +1,47 @@
+﻿codigo,ruta,descripcion,origen
+PLA-GEN-001,planos/PLA-GEN-001.jpg,Lamina de planta (pagina 1 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.1
+PLA-GEN-002,planos/PLA-GEN-002.jpg,Lamina de planta (pagina 2 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.2
+PLA-GEN-003,planos/PLA-GEN-003.jpg,Lamina de planta (pagina 3 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.3
+PLA-GEN-004,planos/PLA-GEN-004.jpg,Lamina de planta (pagina 4 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.4
+PLA-GEN-005,planos/PLA-GEN-005.jpg,Lamina de planta (pagina 5 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.5
+PLA-GEN-006,planos/PLA-GEN-006.jpg,Lamina de planta (pagina 6 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.6
+PLA-GEN-007,planos/PLA-GEN-007.jpg,Lamina de planta (pagina 7 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.7
+PLA-GEN-008,planos/PLA-GEN-008.jpg,Lamina de planta (pagina 8 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.8
+PLA-GEN-009,planos/PLA-GEN-009.jpg,Lamina de planta (pagina 9 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.9
+PLA-GEN-010,planos/PLA-GEN-010.jpg,Lamina de planta (pagina 10 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.10
+PLA-GEN-011,planos/PLA-GEN-011.jpg,Lamina de planta (pagina 11 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.11
+PLA-GEN-012,planos/PLA-GEN-012.jpg,Lamina de planta (pagina 12 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.12
+PLA-GEN-013,planos/PLA-GEN-013.jpg,Lamina de planta (pagina 13 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.13
+PLA-GEN-014,planos/PLA-GEN-014.jpg,Lamina de planta (pagina 14 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.14
+PLA-GEN-015,planos/PLA-GEN-015.jpg,Lamina de planta (pagina 15 de ANTEPROYECTO_COMPLETO.pdf),ANTEPROYECTO_COMPLETO.pdf p.15
+COR-GEN-001,cortes/COR-GEN-001.jpg,Corte (anteproyecto),ANTEPROYECTO_COMPLETO.pdf p.16
+COR-GEN-002,cortes/COR-GEN-002.jpg,Corte (anteproyecto),ANTEPROYECTO_COMPLETO.pdf p.17
+COR-GEN-003,cortes/COR-GEN-003.jpg,Corte (anteproyecto),ANTEPROYECTO_COMPLETO.pdf p.18
+ELE-GEN-001,cortes/ELE-GEN-001.jpg,Elevaciones (anteproyecto),ANTEPROYECTO_COMPLETO.pdf p.19
+ELE-GEN-002,cortes/ELE-GEN-002.jpg,Elevaciones (anteproyecto),ANTEPROYECTO_COMPLETO.pdf p.20
+PLA-GEN-016,planos/PLA-GEN-016.jpg,Lamina de planta (proyecto),PROYECTO_COMPLETO.pdf p.1
+PLA-GEN-017,planos/PLA-GEN-017.jpg,Lamina de planta (proyecto),PROYECTO_COMPLETO.pdf p.2
+PLA-GEN-018,planos/PLA-GEN-018.jpg,Lamina de planta (proyecto),PROYECTO_COMPLETO.pdf p.3
+PLA-GEN-019,planos/PLA-GEN-019.jpg,Lamina de planta (proyecto),PROYECTO_COMPLETO.pdf p.4
+PLA-GEN-020,planos/PLA-GEN-020.jpg,Lamina de planta (proyecto),PROYECTO_COMPLETO.pdf p.5
+COR-GEN-004,cortes/COR-GEN-004.jpg,Corte A-A detalle umbral (proyecto),PROYECTO_COMPLETO.pdf p.6
+DET-GEN-001,tecnico/DET-GEN-001.jpg,Escantillon arquitectonico vivienda con ampliacion de la sala (proyecto),PROYECTO_COMPLETO.pdf p.7
+AXO-GEN-001,axonometrias/AXO-GEN-001.jpg,Isometria del conjunto,ISOS - Vista 3D - ISOMETRIA 1.jpg
+AXO-GEN-002,axonometrias/AXO-GEN-002.jpg,Isometria del conjunto,ISOS - Vista 3D - ISOMETRIA 2.jpg
+AXO-GEN-003,axonometrias/AXO-GEN-003.jpg,Isometria del conjunto,ISOS - Vista 3D - ISOMETRIA 3.jpg
+AXO-GEN-004,axonometrias/AXO-GEN-004.jpg,Isometria del conjunto,ISOS - Vista 3D - ISOMETRIA 4.jpg
+DIA-GEN-001,diagramas/DIA-GEN-001.jpg,Diagrama circulacion colectiva,UGARTE26_circulacion_colectiva.png
+DIA-GEN-002,diagramas/DIA-GEN-002.jpg,Diagrama circulacion domestica,UGARTE26_circulacion_domestica.png
+VIV-GEN-001,vivienda/VIV-GEN-001.jpg,Recorte de planta 5: tipologias DU-01 DU-02 TR-01 TR-02 TR-03,ANTEPROYECTO_COMPLETO.pdf p.6
+ORI-GEN-001,origen/ORI-GEN-001.jpg,Croquis inicial: bloques en altura sobre un suelo comun,UGARTE 26.pdf
+ORI-GEN-002,origen/ORI-GEN-002.jpg,Maqueta de exploracion volumetrica,UGARTE 26.pdf
+ORI-GEN-003,origen/ORI-GEN-003.jpg,Maqueta de niveles y patios,UGARTE 26.pdf
+ORI-GEN-004,origen/ORI-GEN-004.jpg,Nuevo trazo tras el viaje a Brasil,UGARTE 26.pdf
+PRE-GEN-001,presentacion/PRE-GEN-001.jpg,Volumenes que se asocian: cuatro pasos y habitar la pendiente,UGARTE 26.pdf
+PRE-GEN-002,presentacion/PRE-GEN-002.jpg,"Plantas tipo triplex, duplex y flat",UGARTE 26.pdf
+PRE-GEN-003,presentacion/PRE-GEN-003.jpg,El barrio en corte (axonometria seccionada),UGARTE 26.pdf
+PRE-GEN-004,presentacion/PRE-GEN-004.jpg,Del umbral al estar (secuencia de recorrido),UGARTE 26.pdf
+PRE-GEN-005,presentacion/PRE-GEN-005.jpg,Suelo macro urbana adoquin 225x225,UGARTE 26.pdf
+PRE-GEN-006,presentacion/PRE-GEN-006.jpg,Suelo meso calle adoquin 450x450,UGARTE 26.pdf
+PRE-GEN-007,presentacion/PRE-GEN-007.jpg,Suelo micro residencial adoquin 900x900,UGARTE 26.pdf
+REN-GEN-019,renders/REN-GEN-019.jpg,El estar: recorrido que remata en un estar con servicios,UGARTE 26.pdf

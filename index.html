@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conjunto Residencial Ugarte 26 — Taller VII · UCSP</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap">
+<style>
+/* ===== TOKENS (cambiar aquí el color de acento definitivo) ===== */
+:root{--bg:#f4f1ea;--ink:#171614;--mut:#6b675f;--line:#cfc9bc;--acc:#b5553a;--ph:#e9e4d8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151412;--ink:#ece8df;--mut:#9a958a;--line:#38352f;--acc:#d27a5c;--ph:#1e1c19;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#151412;--ink:#ece8df;--mut:#9a958a;--line:#38352f;--acc:#d27a5c;--ph:#1e1c19;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 1rem/1.65 Inter,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+.mono,.n,.todo,.ph::after,.btn,nav a{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--bg);padding:8px;z-index:30}
+/* ===== NAV ===== */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:24px;height:56px}
+.brand{font-weight:600;letter-spacing:.14em;font-size:.78rem;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;flex:1;padding:4px 0}
+nav::-webkit-scrollbar{display:none}
+nav a{text-decoration:none;color:var(--mut);white-space:nowrap;padding:6px 0;border-bottom:1px solid transparent}
+nav a:hover,nav a[aria-current=true]{color:var(--ink);border-color:var(--acc)}
+nav a b{color:var(--acc);font-weight:400;margin-right:6px}
+/* ===== BLOQUES ===== */
+section{padding:clamp(72px,11vw,150px) 0 0}
+.sh{display:grid;grid-template-columns:4rem 1fr;align-items:baseline;border-top:1px solid var(--ink);padding-top:18px;margin-bottom:clamp(32px,5vw,64px)}
+.n{color:var(--acc)}
+h2{font-weight:300;font-size:clamp(2rem,5vw,4rem);line-height:1.05;letter-spacing:-.02em}
+h3{font-weight:500;font-size:1.05rem;margin-bottom:8px}
+.cols{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(16px,2vw,32px)}
+.c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}.c8{grid-column:span 8}.c12{grid-column:span 12}
+@media(max-width:860px){.cols>*{grid-column:span 12}}
+.lead{font-size:clamp(1.15rem,2vw,1.6rem);line-height:1.4;max-width:34ch}
+.todo{color:var(--acc);border-left:2px solid var(--acc);padding:2px 0 2px 10px;display:block;line-height:1.6;text-transform:none;letter-spacing:.02em;margin:0 0 10px}
+.mut{color:var(--mut)}
+/* placeholder de imagen */
+.ph{position:relative;background:repeating-linear-gradient(135deg,transparent 0 11px,var(--line) 11px 12px),var(--ph);border:1px dashed var(--mut);min-height:220px;display:grid;place-items:center;color:var(--mut);aspect-ratio:var(--ar,16/10);overflow:hidden}
+.ph::after{content:attr(data-l);background:var(--bg);padding:6px 10px;text-align:center;max-width:90%}
+.ph>img,.ph>svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph:has(>svg)::after{position:absolute;left:12px;bottom:12px;max-width:none}
+.ph.tall{--ar:3/4}.ph.wide{--ar:21/9}
+/* botones */
+.btn{border:1px solid var(--ink);background:none;color:var(--ink);padding:.8em 1.2em;cursor:pointer;text-decoration:none;display:inline-block;transition:background .2s,color .2s}
+.btn:hover,.btn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.btn[disabled],.btn[aria-disabled=true]{opacity:.4;cursor:not-allowed;pointer-events:none}
+.rows li{display:grid;grid-template-columns:3rem 1fr auto;gap:16px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
+.rows li:last-child{border-bottom:1px solid var(--line)}
+.rows .n{color:var(--acc)}
+.rv{opacity:1}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .8s,transform .8s}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}}
+/* ===== PORTADA ===== */
+#portada{padding-top:clamp(32px,5vw,64px)}
+h1{font-weight:300;font-size:clamp(2.8rem,10.5vw,9.5rem);line-height:.92;letter-spacing:-.035em;margin-bottom:clamp(24px,4vw,48px)}
+h1 em{font-style:normal;color:var(--acc)}
+.meta{display:grid;gap:4px;color:var(--mut)}
+.hero-img{margin:clamp(28px,4vw,56px) 0 28px;--ar:21/9;min-height:300px}
+/* ===== EXPLORACIÓN ===== */
+.xp{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,3vw,48px)}
+@media(max-width:860px){.xp{grid-template-columns:1fr}}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;align-items:center}
+.lv{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.lv .btn{padding:.55em 0;min-width:2.7rem;text-align:center}
+.plan{border:1px solid var(--line)}
+.plan svg{display:block;width:100%;height:auto}
+.zone{fill:var(--acc);fill-opacity:0;stroke:var(--ink);stroke-width:1.2;cursor:pointer;transition:fill-opacity .2s}
+.zone:hover{fill-opacity:.16}.zone:focus-visible{fill-opacity:.16;stroke-width:3;outline:none}
+.zone.on{fill-opacity:.5}
+.zl{font:500 11px ui-monospace,Menlo,monospace;fill:var(--ink);pointer-events:none;text-anchor:middle}
+.info{border-top:1px solid var(--ink);padding-top:16px}
+.info h3{font-size:1.6rem;font-weight:300;margin:6px 0 14px}
+.info dl{display:grid;grid-template-columns:6rem 1fr;gap:8px 12px;margin:0 0 16px}
+.info dt{color:var(--mut)}.info dd{margin:0}
+/* ===== VARIOS ===== */
+.towers{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,40px)}
+@media(max-width:700px){.towers{grid-template-columns:1fr}}
+.big{font-size:clamp(3rem,8vw,6rem);font-weight:200;letter-spacing:-.03em;line-height:1}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,24px)}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(12px,2vw,24px)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,24px)}
+@media(max-width:700px){.grid3,.grid4{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}}
+.g{border:1px dashed var(--mut);cursor:zoom-in;font:inherit;color:var(--mut);padding:0}
+.g[hidden]{display:none}
+dialog{border:1px solid var(--ink);background:var(--bg);color:var(--ink);width:min(960px,92vw);padding:20px}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog img{width:100%}
+.viewer{border:1px solid var(--line);min-height:50vh;display:grid;place-items:center;color:var(--mut);margin-top:24px}
+.viewer iframe{width:100%;height:70vh;border:0}
+footer{margin-top:clamp(80px,12vw,160px);border-top:1px solid var(--ink);padding:28px 0 48px;color:var(--mut)}
+input[type=range]{width:100%;accent-color:var(--acc)}
+
+
+/* ===== AJUSTES RESPONSIVE — ETAPA MÓVIL ===== */
+html, body { max-width:100%; overflow-x:hidden; }
+img, video, iframe, svg { max-width:100%; }
+.wrap { width:100%; min-width:0; }
+.cols > *, .xp > *, .towers > *, .grid2 > *, .grid3 > *, .grid4 > * { min-width:0; }
+.ph { min-width:0; }
+.rows li > * { min-width:0; overflow-wrap:anywhere; }
+
+@media (max-width:600px) {
+  html { scroll-padding-top:92px; }
+  body { font-size:15px; line-height:1.6; }
+  .wrap { padding-left:18px; padding-right:18px; }
+
+  /* Navegación en dos franjas: marca arriba y secciones desplazables abajo. */
+  header.top .wrap {
+    height:auto; min-height:0; display:flex; flex-direction:column;
+    align-items:stretch; gap:0; padding-top:7px; padding-bottom:0;
+  }
+  .brand { display:block; padding:5px 0 8px; font-size:.72rem; }
+  nav {
+    width:100%; min-width:0; flex:none; gap:17px; margin:0;
+    padding:4px 0 10px; overflow-x:auto; overscroll-behavior-x:contain;
+    -webkit-overflow-scrolling:touch;
+  }
+  nav a { font-size:.65rem; }
+
+  section { padding-top:68px; }
+  #portada { padding-top:32px; }
+  h1 { font-size:clamp(3rem, 15vw, 4.7rem); line-height:.94; }
+  h2 { font-size:clamp(2rem, 9vw, 3rem); }
+  .sh { grid-template-columns:2.2rem minmax(0,1fr); gap:8px; padding-top:14px; margin-bottom:30px; }
+  .n, .mono, .todo, .btn, nav a { letter-spacing:.045em; }
+  .lead { max-width: none; }
+  .meta { margin-top:6px; }
+  .hero-img { min-height:190px; aspect-ratio:16/10; }
+
+  /* Grillas con dos columnas para piezas visuales; una para contenido textual. */
+  .grid3, .grid4 { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  .grid2 { grid-template-columns:1fr; gap:12px; }
+  .towers { grid-template-columns:1fr; gap:34px; }
+  .xp { grid-template-columns:minmax(0,1fr); gap:22px; }
+  .ctl { gap:7px; }
+  .ctl .btn { font-size:.64rem; padding:.72em .85em; }
+  .lv { gap:6px; }
+  .lv .btn { min-width:2.35rem; padding:.5em 0; }
+
+  /* Los planos conservan legibilidad y se pueden desplazar horizontalmente,
+     sin ensanchar la página completa. */
+  .plan { width:100%; max-width:100%; overflow-x:auto; overflow-y:hidden;
+    overscroll-behavior-x:contain; -webkit-overflow-scrolling:touch; }
+  .plan svg { width:100%; min-width:520px; max-width:none; height:auto; }
+  .info { min-width:0; }
+  .info dl { grid-template-columns:5.2rem minmax(0,1fr); gap:7px 10px; }
+  .info h3 { font-size:1.4rem; }
+
+  .rows li { grid-template-columns:2.2rem minmax(0,1fr); gap:9px 12px; padding:13px 0; }
+  .rows li > :last-child { grid-column:2; justify-self:start; }
+  #docl li > :last-child { display:flex; flex-wrap:wrap; gap:6px; }
+  .btn { max-width:100%; white-space:normal; }
+
+  dialog { width:calc(100vw - 24px); max-width:none; max-height:88dvh; overflow:auto; padding:12px; }
+  .viewer { min-height:38vh; }
+  .viewer iframe { height:62vh; }
+  footer { padding-bottom:32px; }
+}
+
+@media (max-width:360px) {
+  .wrap { padding-left:14px; padding-right:14px; }
+  .grid3, .grid4 { grid-template-columns:1fr; }
+  .sh { grid-template-columns:1.8rem minmax(0,1fr); }
+  .lv .btn { min-width:2.1rem; }
+}
+
+@media (min-width:601px) and (max-width:860px) {
+  header.top .wrap { gap:14px; }
+  nav { gap:13px; }
+  nav a { font-size:.66rem; }
+  .wrap { padding-left:24px; padding-right:24px; }
+  .rows li { grid-template-columns:2.5rem minmax(0,1fr) auto; }
+}
+
+/* ===== IMÁGENES REALES EN MARCADORES (.ph) ===== */
+/* Evita que un recuadro con proporción fija se salga de su columna en las cuadrículas (p. ej. en móvil) */
+.grid2>.ph,.grid3>.ph,.grid4>.ph{width:100%}
+/* En la galería manda la proporción 16:10, no la altura mínima de los marcadores */
+.g{min-height:0}
+.ph:has(>img){border:0;background:var(--ph)}
+.ph:has(>img)::after{display:none}
+.g{transition:opacity .2s}.g:hover{opacity:.88}
+dialog img{max-height:78vh;object-fit:contain;display:block;margin:0 auto}
+.lbcap{margin:12px 0 0;text-transform:none;letter-spacing:.02em}
+
+/* ===== VISOR PDF (Documentación) ===== */
+.viewer .vw{width:100%;min-width:0;align-self:stretch;justify-self:stretch}
+.viewer iframe{display:block}
+.vbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.vbar .vact{display:flex;flex-wrap:wrap;gap:8px}
+.vnote{padding:10px 14px;border-top:1px solid var(--line);text-transform:none;letter-spacing:.02em}
+
+
+/* ===== CONTENIDO REAL ===== */
+dialog{width:min(1240px,95vw)}
+.fg{margin:0;min-width:0}
+.fg>.ph,.cols>div>.ph.g{width:100%;min-height:0;display:grid}
+.xp{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+@media(max-width:860px){.xp{grid-template-columns:minmax(0,1fr)}}
+.fg figcaption{margin-top:10px;color:var(--mut);text-transform:none;letter-spacing:.02em;line-height:1.5}
+.fg figcaption b{color:var(--ink);font-weight:500}
+.ph.lam{--ar:1.414}
+.ph.lam>img,.ph.iso>img{object-fit:contain;background:#fff}
+.ph.lam:has(>img),.ph.iso:has(>img){border:1px solid var(--line)}
+.ph.lam.wide2{--ar:2.29}
+.ph.iso{--ar:1.4}
+.ph.sq{--ar:4/3}
+.ph.tl{--ar:3/4}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin:0 0 clamp(36px,5vw,64px)}
+.stats>div{border-top:1px solid var(--ink);padding-top:12px}
+.stats .big{font-size:clamp(2rem,5vw,3.6rem)}
+.stats p{margin-top:6px}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr}}
+.quote{margin:0 0 clamp(36px,5vw,64px);padding:0;border:0;max-width:30ch;font-size:clamp(1.3rem,2.6vw,2.2rem);line-height:1.3;font-weight:300}
+.quote cite{display:block;margin-top:14px;font-style:normal;color:var(--mut)}
+dl.ficha{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:0;margin:0}
+dl.ficha dt,dl.ficha dd{margin:0;padding:11px 0;border-top:1px solid var(--line)}
+dl.ficha dt{color:var(--mut)}
+dl.ficha dd:last-of-type,dl.ficha dt:last-of-type{border-bottom:1px solid var(--line)}
+@media(max-width:600px){dl.ficha{grid-template-columns:6.4rem minmax(0,1fr)}}
+.tbl{width:100%;border-collapse:collapse}
+.tbl th,.tbl td{text-align:left;padding:9px 10px 9px 0;border-top:1px solid var(--line);vertical-align:baseline}
+.tbl th{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:400}
+.tbl td.m{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.78rem;white-space:nowrap}
+.tbl tr:last-child td{border-bottom:1px solid var(--line)}
+.tbl .tt{color:var(--acc)}
+h3.sub{margin-top:clamp(40px,6vw,72px)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
+.steps.s4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:700px){.steps,.steps.s4{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.steps,.steps.s4{grid-template-columns:1fr}}
+.steps h4{margin:14px 0 4px;font-weight:500;font-size:1rem}
+.steps p{color:var(--mut);font-size:.95rem;margin:0}
+.steps .n{display:block;margin-bottom:6px}
+.nl{counter-reset:nl;margin:0;padding:0;list-style:none}
+.nl li{counter-increment:nl;display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:8px;padding:11px 0;border-top:1px solid var(--line)}
+.nl li:last-child{border-bottom:1px solid var(--line)}
+.nl li::before{content:counter(nl,decimal-leading-zero);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.72rem;color:var(--acc);padding-top:.25em}
+.nl b{font-weight:500}
+.nl span{color:var(--mut)}
+.leg{margin:12px 0 0;padding:0;list-style:none}
+.leg li{display:flex;gap:10px;align-items:baseline;padding:5px 0;font-size:.92rem}
+.leg i{flex:none;width:12px;height:12px;display:inline-block;border:1px solid rgba(0,0,0,.25);transform:translateY(1px)}
+.leg code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.78rem;color:var(--mut);min-width:3.2rem}
+.mat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+@media(max-width:700px){.mat{grid-template-columns:1fr 1fr}}
+.mat div i{display:block;aspect-ratio:1.4;margin-bottom:10px}
+.mat b{display:block;font-weight:500}
+.mat span{color:var(--mut);font-size:.92rem}
+/* visor de plantas */
+.pvt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.pvt .btn{padding:.55em .9em}
+.pv{overflow:auto;max-height:78vh;border:1px solid var(--line);background:#fff;cursor:grab;touch-action:pan-x pan-y;overscroll-behavior:contain}
+.pv.drag{cursor:grabbing;user-select:none}
+.pvi{position:relative;min-width:680px}
+.pvi>img{display:block;width:100%;height:auto;-webkit-user-drag:none;user-select:none}
+.pin{position:absolute;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;border:2px solid var(--acc);background:rgba(181,85,58,.2);cursor:pointer;padding:0;transition:background .15s,box-shadow .15s}
+.pin:hover,.pin:focus-visible{background:var(--acc);outline:none}
+.pin.on{background:var(--acc);box-shadow:0 0 0 5px rgba(181,85,58,.28)}
+.lvi{margin:0 0 18px}
+.sp{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 18px}
+.sp .btn{padding:.5em .8em;text-transform:none;letter-spacing:.02em}
+.sp .btn small{opacity:.6;margin-left:4px}
+.vid{width:100%;display:block;background:#000;aspect-ratio:16/9}
+.tb{margin-top:clamp(36px,5vw,60px)}
+.tbh{display:grid;grid-template-columns:4rem 1fr;align-items:baseline;margin-bottom:16px}
+.tbh h3{margin:0}
+@media(max-width:600px){.tbh{grid-template-columns:2.2rem 1fr}}
+.cap2{margin-top:12px}
+.fxc{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+</style>
+</head>
+<body>
+<a class="skip" href="#proyecto">Saltar al contenido</a>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#portada">CONJUNTO RESIDENCIAL UGARTE 26</a>
+  <nav aria-label="Secciones">
+    <a href="#portada"><b>00</b>Portada</a><a href="#proyecto"><b>01</b>Proyecto</a><a href="#urbano"><b>02</b>Urbano</a>
+    <a href="#sistema"><b>03</b>Sistema</a><a href="#explorar"><b>04</b>Explorar</a><a href="#vivienda"><b>05</b>Vivienda</a>
+    <a href="#visual"><b>06</b>Visual</a><a href="#tecnico"><b>07</b>Técnico</a><a href="#docs"><b>08</b>Docs</a>
+  </nav>
+</div></header>
+
+<main>
+<!-- ========== 00 PORTADA ========== -->
+<section id="portada"><div class="wrap">
+  <h1>Conjunto<br>residencial<br><em>Ugarte 26</em></h1>
+  <div class="cols">
+    <p class="lead c7">Del trazo a la forma, y de la forma al espacio habitable.</p>
+    <div class="meta mono c5"><span>Vivienda social de alta densidad</span><span>Arequipa, Perú</span><span>UCSP · Universidad Católica San Pablo</span><span>Taller VII de Arquitectura</span><span>2026</span></div>
+  </div>
+  <div class="ph hero-img" id="hero" data-l="Render principal"><img src="imagenes/renders/miniaturas/REN-GEN-003-1600.jpg" alt="Fachada del conjunto y cancha deportiva en el espacio público" fetchpriority="high" decoding="async"></div>
+  <a class="btn" href="#proyecto">Explorar el proyecto ↓</a>
+</div></section>
+
+<!-- ========== 01 EL PROYECTO ========== -->
+<section id="proyecto"><div class="wrap">
+  <header class="sh"><span class="n">01</span><h2>El proyecto</h2></header>
+  <blockquote class="quote rv">La arquitectura es creada, inventada de nuevo, por cada hombre que camina en ella.<cite class="mono">Lina Bo Bardi · dedicado a mi maestra, después de recorrer sus obras en Brasil (noviembre 2026)</cite></blockquote>
+  <div class="stats rv">
+    <div><div class="big">15 868<span class="mut" style="font-size:.4em"> m²</span></div><p class="mono mut">Área total del proyecto</p></div>
+    <div><div class="big">16</div><p class="mono mut">Niveles · Edificio A</p></div>
+    <div><div class="big">13</div><p class="mono mut">Niveles · Edificio B</p></div>
+    <div><div class="big">1–8</div><p class="mono mut">Personas por vivienda</p></div>
+  </div>
+  <div class="cols">
+    <div class="c6 rv"><h3>Resumen</h3>
+      <p>UGARTE 26 es un conjunto residencial de vivienda social de alta densidad en Arequipa, desarrollado en el Taller de Proyectos de Arquitectura VII de la UCSP. Dos edificios —A, de 16 niveles, y B, de 13— se levantan sobre un sótano de estacionamiento y un primer nivel abierto al barrio, con comercio, plaza, espejo de agua y juegos.</p>
+      <p style="margin-top:14px">Sobre la base se suman coworking vecinal, SUM, oficinas y una losa deportiva; comercio de barrio; viviendas para 1 a 8 personas (tríplex, dúplex y flats); y estares, talleres, vivero, gimnasio y terraza común repartidos en altura.</p></div>
+    <div class="c6 rv"><h3>Ficha del proyecto</h3>
+      <dl class="ficha mono">
+        <dt>Proyecto</dt><dd>Conjunto Residencial Ugarte 26</dd>
+        <dt>Tema</dt><dd>Vivienda social de alta densidad</dd>
+        <dt>Taller</dt><dd>Taller de Proyectos de Arquitectura 7.1 (VII) · UCSP</dd>
+        <dt>Cátedra</dt><dd>Arq. Arias · Arq. Perochena · Arq. Zegarra-Ballón</dd>
+        <dt>Autor</dt><dd>Bruno Zumarán Medina</dd>
+        <dt>Área total</dt><dd>15 868.21 m²</dd>
+        <dt>Edificios</dt><dd>A · 16 niveles &nbsp;/&nbsp; B · 13 niveles</dd>
+        <dt>Ubicación</dt><dd>Arequipa, Perú · calles en el plano: Av. Miguel Forga, Eduardo López de Romaña, Av. Alfonso Ugarte, Cayetano Arenas, Ernesto Gunther</dd>
+        <dt>Fecha</dt><dd>10 / 12 / 2026</dd>
+      </dl></div>
+  </div>
+
+  <h3 class="sub">Origen · de la intuición a la propuesta</h3>
+  <p class="mut" style="margin-bottom:22px;max-width:60ch">Primero dibujar, luego explorar la forma y finalmente trabajar los niveles y el espacio.</p>
+  <div class="steps rv">
+    <figure class="fg"><span class="n mono">01 · Dibujo · la intuición</span><button class="ph g iso" style="--ar:1.1" data-src="imagenes/origen/ORI-GEN-001.jpg" data-thumb="imagenes/origen/ORI-GEN-001.jpg" data-code="ORI-GEN-001" data-l="Croquis inicial: bloques en altura unidos sobre un suelo común"></button><h4>Bloques en altura sobre un suelo común</h4><p>¿Qué forma puede tener?</p></figure>
+    <figure class="fg"><span class="n mono">02 · Forma · la exploración</span><button class="ph g iso" style="--ar:1.1" data-src="imagenes/origen/ORI-GEN-002.jpg" data-thumb="imagenes/origen/ORI-GEN-002.jpg" data-code="ORI-GEN-002" data-l="Maqueta de exploración volumétrica"></button><h4>Volúmenes que se fragmentan</h4><p>La circulación los conecta. ¿Cómo se habitan?</p></figure>
+    <figure class="fg"><span class="n mono">03 · Niveles · el espacio</span><button class="ph g iso" style="--ar:1.1" data-src="imagenes/origen/ORI-GEN-003.jpg" data-thumb="imagenes/origen/ORI-GEN-003.jpg" data-code="ORI-GEN-003" data-l="Maqueta de niveles, patios y espacios de encuentro"></button><h4>Niveles escalonados</h4><p>Aparecen patios y espacios de encuentro. Así nace la propuesta.</p></figure>
+  </div>
+
+  <h3 class="sub">El primer nuevo trazo</h3>
+  <div class="cols">
+    <div class="c5 rv"><button class="ph g iso" style="--ar:0.8" data-src="imagenes/origen/ORI-GEN-004.jpg" data-thumb="imagenes/origen/ORI-GEN-004.jpg" data-code="ORI-GEN-004" data-l="Croquis del nuevo trazo tras el viaje a Brasil"></button></div>
+    <div class="c7 rv"><p class="mono mut" style="margin-bottom:14px">Etapa grupal → Viaje a Brasil → Nuevo trazo</p>
+      <p style="font-size:1.15rem;max-width:44ch">Después de Brasil la propuesta cambió de raíz: no un solo bloque, sino varios volúmenes conectados.</p>
+      <ol class="nl" style="margin-top:22px"><li><span><b>Volúmenes en altura,</b> separados</span></li><li><span><b>Trazo rojo:</b> la circulación que los une</span></li><li><span><b>Color azul:</b> lugares de encuentro</span></li><li><span><b>El suelo</b> como base común</span></li></ol></div>
+  </div>
+
+  <h3 class="sub">Estrategias generales</h3>
+  <ol class="nl rv">
+    <li><span><b>Fragmentar y asociar.</b> Cuatro barras abren patios; puentes y núcleos unen las barras altas.</span></li>
+    <li><span><b>Habitar la pendiente.</b> Un terreno de casi 7 m de desnivel: calle baja, suelo intermedio y calle alta, con comercio a la calle, interior y hacia la otra calle.</span></li>
+    <li><span><b>Un suelo que se lee.</b> Mientras más te acercas a casa, la pieza del pavimento crece y el color se aclara.</span></li>
+    <li><span><b>Una red de recorridos.</b> Circulaciones comunes entre vecinos y escaleras propias dentro de cada casa; todo remata en un estar.</span></li>
+    <li><span><b>Vida común en altura.</b> Estares y servicios cada pocos niveles (N4, N7, N10, N13 y N15), abiertos al vacío.</span></li>
+    <li><span><b>Vivienda que crece.</b> Toda vivienda parte de 8×8 m y se amplía en módulos de 2×4 m.</span></li>
+    <li><span><b>Pocos materiales, a la vista.</b> Concreto aparente, acero pintado, ladrillo y vidrio: la estructura es el acabado.</span></li>
+  </ol>
+</div></section>
+
+<!-- ========== 02 ESTRATEGIA URBANA ========== -->
+<section id="urbano"><div class="wrap">
+  <header class="sh"><span class="n">02</span><h2>Estrategia urbana</h2></header>
+  <div class="grid2 rv">
+    <figure class="fg"><button class="ph g lam"  data-src="imagenes/planos/PLA-GEN-002.jpg" data-thumb="imagenes/planos/miniaturas/PLA-GEN-002.jpg" data-code="PLA-GEN-002" data-l="Implantación: planta del nivel 1"></button><figcaption class="mono"><b>Implantación · planta del nivel 1</b> (NPT +2.85, esc. 1:250). Rotulados: ingreso al conjunto, plaza pública, espejo de agua, juegos, ciclo parqueo, comercio, restaurante y minimarket.</figcaption></figure>
+    <figure class="fg"><button class="ph g "  data-src="imagenes/renders/REN-GEN-001.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-001.jpg" data-code="REN-GEN-001" data-l="Relación con el entorno: vista exterior desde la calle"></button><figcaption class="mono"><b>Relación con el entorno</b> · vista exterior del conjunto desde la calle.</figcaption></figure>
+    <figure class="fg"><button class="ph g iso"  data-src="imagenes/diagramas/DIA-GEN-001.jpg" data-thumb="imagenes/diagramas/miniaturas/DIA-GEN-001.jpg" data-code="DIA-GEN-001" data-l="Diagrama de circulación colectiva"></button><figcaption class="mono"><b>Conexiones y recorridos</b> · diagrama de circulación colectiva.</figcaption></figure>
+    <figure class="fg"><button class="ph g "  data-src="imagenes/renders/REN-GEN-004.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-004.jpg" data-code="REN-GEN-004" data-l="Espacio público con áreas verdes, pérgola y bicicletero"></button><figcaption class="mono"><b>Espacios públicos y colectivos</b> · áreas verdes, pérgola y bicicletero.</figcaption></figure>
+  </div>
+
+  <h3 class="sub">Volúmenes que se asocian · habitar la pendiente</h3>
+  <p class="mut" style="margin-bottom:18px;max-width:64ch">Cuatro pasos sobre una pendiente de casi 7 m: un volumen se fragmenta en barras que abren patios, puentes y núcleos unen las barras altas, y zócalos y planta libre activan el suelo.</p>
+  <figure class="fg rv"><button class="ph g iso" style="--ar:2.17" data-src="imagenes/presentacion/PRE-GEN-001.jpg" data-thumb="imagenes/presentacion/PRE-GEN-001.jpg" data-code="PRE-GEN-001" data-l="Volúmenes que se asocian: partida, fragmentar, asociar y habitar"></button>
+    <figcaption class="mono"><b>Partida · Fragmentar · Asociar · Habitar.</b> Calle baja (0): barras alta y media abren al nivel de calle · Suelo intermedio (+1): planta libre bajo la barra perpendicular · Calle alta (+2): la barra baja arranca en el tercer piso.</figcaption></figure>
+
+  <h3 class="sub">Un suelo que se lee</h3>
+  <p class="mut" style="margin-bottom:18px;max-width:64ch">Mientras más te acercas a casa, la pieza crece y el color se aclara.</p>
+  <div class="grid3 rv">
+    <figure class="fg"><button class="ph g sq"  data-src="imagenes/presentacion/PRE-GEN-005.jpg" data-thumb="imagenes/presentacion/PRE-GEN-005.jpg" data-code="PRE-GEN-005" data-l="Escala macro urbana: adoquín de concreto prefabricado 225 x 225 mm"></button><figcaption class="mono"><b>01 · Macro urbana</b> · adoquín de concreto prefabricado de 225 × 225 mm.</figcaption></figure>
+    <figure class="fg"><button class="ph g sq"  data-src="imagenes/presentacion/PRE-GEN-006.jpg" data-thumb="imagenes/presentacion/PRE-GEN-006.jpg" data-code="PRE-GEN-006" data-l="Escala meso calle: adoquín de concreto prefabricado 450 x 450 mm"></button><figcaption class="mono"><b>02 · Meso calle</b> · adoquín de concreto prefabricado de 450 × 450 mm.</figcaption></figure>
+    <figure class="fg"><button class="ph g sq"  data-src="imagenes/presentacion/PRE-GEN-007.jpg" data-thumb="imagenes/presentacion/PRE-GEN-007.jpg" data-code="PRE-GEN-007" data-l="Escala micro residencial: adoquín de concreto prefabricado 900 x 900 mm"></button><figcaption class="mono"><b>03 · Micro residencial</b> · adoquín de concreto prefabricado de 900 × 900 mm.</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- ========== 03 SISTEMA ARQUITECTÓNICO ========== -->
+<section id="sistema"><div class="wrap">
+  <header class="sh"><span class="n">03</span><h2>Sistema arquitectónico</h2></header>
+  <div class="towers rv">
+    <article><div class="big">A <span class="mut">/ 16</span></div><p class="mono mut">Edificio A · 16 niveles</p>
+      <ul class="rows" style="margin:18px 0">
+        <li><span class="n">N14</span><span>Flats</span><span class="mono mut">+42.85</span></li>
+        <li><span class="n">N15</span><span>Gimnasio · terraza común</span><span class="mono mut">+45.85</span></li>
+        <li><span class="n">N16</span><span>Azotea</span><span class="mono mut">+48.85</span></li></ul></article>
+    <article><div class="big">B <span class="mut">/ 13</span></div><p class="mono mut">Edificio B · 13 niveles</p>
+      <ul class="rows" style="margin:18px 0">
+        <li><span class="n">N11</span><span>Flats</span><span class="mono mut">+33.85</span></li>
+        <li><span class="n">N12</span><span>Flats</span><span class="mono mut">+36.85</span></li>
+        <li><span class="n">N13</span><span>Vivero · huertos comunitarios</span><span class="mono mut">+39.85</span></li></ul></article>
+  </div>
+
+  <h3 class="sub">Axonometrías del conjunto</h3>
+  <div class="grid2 rv">
+    <figure class="fg"><button class="ph g iso"  data-src="imagenes/axonometrias/AXO-GEN-001.jpg" data-thumb="imagenes/axonometrias/miniaturas/AXO-GEN-001.jpg" data-code="AXO-GEN-001" data-l="Isometría del conjunto 1"></button><figcaption class="mono">Isometría 1</figcaption></figure>
+    <figure class="fg"><button class="ph g iso"  data-src="imagenes/axonometrias/AXO-GEN-002.jpg" data-thumb="imagenes/axonometrias/miniaturas/AXO-GEN-002.jpg" data-code="AXO-GEN-002" data-l="Isometría del conjunto 2"></button><figcaption class="mono">Isometría 2</figcaption></figure>
+    <figure class="fg"><button class="ph g iso"  data-src="imagenes/axonometrias/AXO-GEN-003.jpg" data-thumb="imagenes/axonometrias/miniaturas/AXO-GEN-003.jpg" data-code="AXO-GEN-003" data-l="Isometría del conjunto 3"></button><figcaption class="mono">Isometría 3</figcaption></figure>
+    <figure class="fg"><button class="ph g iso"  data-src="imagenes/axonometrias/AXO-GEN-004.jpg" data-thumb="imagenes/axonometrias/miniaturas/AXO-GEN-004.jpg" data-code="AXO-GEN-004" data-l="Isometría del conjunto 4"></button><figcaption class="mono">Isometría 4</figcaption></figure>
+  </div>
+
+  <h3 class="sub">Recorrer el edificio</h3>
+  <p class="mut" style="margin-bottom:18px;max-width:64ch">Una red común conecta a los vecinos; dentro de cada casa, su propia escalera. Toda esta red remata en un estar.</p>
+  <div class="grid2 rv">
+    <figure class="fg"><button class="ph g iso"  data-src="imagenes/diagramas/DIA-GEN-001.jpg" data-thumb="imagenes/diagramas/miniaturas/DIA-GEN-001.jpg" data-code="DIA-GEN-001" data-l="Circulación colectiva: entre vecinos"></button><figcaption class="mono"><b>A · Entre vecinos</b> · circulaciones generales del conjunto, accesos interiores y pasillos y calles aéreas.</figcaption></figure>
+    <figure class="fg"><button class="ph g iso"  data-src="imagenes/diagramas/DIA-GEN-002.jpg" data-thumb="imagenes/diagramas/miniaturas/DIA-GEN-002.jpg" data-code="DIA-GEN-002" data-l="Circulación doméstica: dentro de casa"></button><figcaption class="mono"><b>B · Dentro de casa</b> · circulación vertical dentro de las viviendas.</figcaption></figure>
+  </div>
+
+  <h3 class="sub">Del umbral al estar</h3>
+  <p class="mut" style="margin-bottom:18px;max-width:64ch">Se entra por un umbral de concreto, se sube por rampas hasta el nivel cuatro, donde empieza la vivienda, y cada recorrido remata en un estar con servicios. Desde ahí, escaleras y puentes repiten la secuencia hacia arriba.</p>
+  <div class="cols rv">
+    <div class="c7"><button class="ph g iso" style="--ar:1.7" data-src="imagenes/presentacion/PRE-GEN-004.jpg" data-thumb="imagenes/presentacion/PRE-GEN-004.jpg" data-code="PRE-GEN-004" data-l="Del umbral al estar: secuencia de recorrido"></button></div>
+    <div class="c5"><ol class="nl">
+      <li><span><b>Umbral de concreto</b> · ascensores y escalera protegida</span></li>
+      <li><span><b>Rampas</b> · suben hasta el nivel 4</span></li>
+      <li><span><b>Estares residenciales</b> · nivel 4, empieza la vivienda</span></li>
+      <li><span><b>Servicios</b> · en las barras</span></li>
+      <li><span><b>Escaleras y puentes</b> · llevan al siguiente nivel</span></li>
+      <li><span><b>Estares y servicios</b> · nivel 7, segundo encuentro</span></li>
+      <li><span><b>Y el ciclo se repite</b> · talleres, vivero, gimnasio y estares (niveles 10 al 15)</span></li></ol></div>
+  </div>
+
+  <h3 class="sub">El barrio en corte</h3>
+  <div class="cols rv">
+    <div class="c8"><button class="ph g iso" style="--ar:1.47" data-src="imagenes/presentacion/PRE-GEN-003.jpg" data-thumb="imagenes/presentacion/PRE-GEN-003.jpg" data-code="PRE-GEN-003" data-l="El barrio en corte: axonometría seccionada"></button></div>
+    <div class="c4"><ol class="nl">
+      <li><span><b>Puentes tipo cercha</b> con escaleras interiores: cruzar es encontrarse.</span></li>
+      <li><span><b>Óculos:</b> la luz y el aire bajan hasta el N4.</span></li>
+      <li><span><b>Estares y servicios</b> cada pocos niveles, abiertos al vacío.</span></li>
+      <li><span><b>Vivienda en las barras:</b> tríplex, dúplex y flats.</span></li>
+      <li><span><b>Barrio abierto en la base:</b> losa, comercio y coworking.</span></li></ol></div>
+  </div>
+
+  <h3 class="sub">Lo que sostiene la vida común</h3>
+  <div class="cols rv">
+    <div class="c5"><ul class="rows" style="--x:0">
+      <li style="grid-template-columns:1fr"><span><b>Barrio abierto · N1–3</b><br><span class="mut">Minimarket y 8 locales, coworking vecinal, SUM y salón de eventos, salas de reunión y losa deportiva.</span></span></li>
+      <li style="grid-template-columns:1fr"><span><b>Comercio de barrio · N4</b><br><span class="mut">Bodegas, panaderías, sastrerías y los estares residenciales donde empieza la vivienda.</span></span></li>
+      <li style="grid-template-columns:1fr"><span><b>Servicios en altura · N7, N10, N13, N15</b><br><span class="mut">Ludoteca infantil con parque en doble altura, lavandería comunitaria, cuartos de alquiler, talleres, vivero, gimnasio y terraza común.</span></span></li>
+      <li style="grid-template-columns:1fr"><span><b>Vivienda para 1 a 8 personas</b><br><span class="mut">Tríplex 4–8 · dúplex 3–6 · flats 1–4. Viviendas-comercio y módulos productivos que pueden ser bodega o taller.</span></span></li></ul></div>
+    <div class="c7"><div class="cols" style="gap:20px"><div class="c7"><figure class="fg"><button class="ph g lam"  data-src="imagenes/cortes/COR-GEN-003.jpg" data-thumb="imagenes/cortes/miniaturas/COR-GEN-003.jpg" data-code="COR-GEN-003" data-l="Corte longitudinal (anteproyecto)"></button><figcaption class="mono">Corte longitudinal del anteproyecto (lámina L-17). Clic para ampliar.</figcaption></figure></div>
+      <div class="c5" style="min-width:0"><table class="tbl"><thead><tr><th>Nivel</th><th>Uso</th><th>NPT (m)</th></tr></thead><tbody><tr><td class="m tt">N16</td><td>Azotea</td><td class="m">+48.85</td></tr>
+<tr><td class="m tt">N15</td><td>Gimnasio · terraza común</td><td class="m">+45.85</td></tr>
+<tr><td class="m tt">N14</td><td>Flats</td><td class="m">+42.85</td></tr>
+<tr><td class="m tt">N13</td><td>Vivero</td><td class="m">+39.85</td></tr>
+<tr><td class="m tt">N12</td><td>Flats</td><td class="m">+36.85</td></tr>
+<tr><td class="m tt">N11</td><td>Flats</td><td class="m">+33.85</td></tr>
+<tr><td class="m tt">N10</td><td>Talleres de cocina, carpintería y arte</td><td class="m">+30.85</td></tr>
+<tr><td class="m tt">N9</td><td>Dúplex</td><td class="m">+27.85</td></tr>
+<tr><td class="m tt">N8</td><td>Dúplex</td><td class="m">+24.85</td></tr>
+<tr><td class="m tt">N7</td><td>Estar · ludoteca infantil · lavandería comunitaria · cuartos de alquiler</td><td class="m">+21.85</td></tr>
+<tr><td class="m tt">N6</td><td>Tríplex</td><td class="m">+18.85</td></tr>
+<tr><td class="m tt">N5</td><td>Tríplex</td><td class="m">+15.85</td></tr>
+<tr><td class="m tt">N4</td><td>Comercio de barrio · estares residenciales</td><td class="m">+12.85</td></tr>
+<tr><td class="m tt">N3</td><td>Oficinas</td><td class="m">+9.85</td></tr>
+<tr><td class="m tt">N2</td><td>Coworking vecinal · SUM · oficinas · losa deportiva</td><td class="m">+6.35</td></tr>
+<tr><td class="m tt">N1</td><td>Minimarket · 8 locales · acceso</td><td class="m">+2.85</td></tr>
+<tr><td class="m tt">S1</td><td>Estacionamiento</td><td class="m">−0.90</td></tr></tbody></table></div></div></div>
+  </div>
+</div></section>
+
+<!-- ========== 04 EXPLORACIÓN INTERACTIVA ========== -->
+<section id="explorar"><div class="wrap">
+  <header class="sh"><span class="n">04</span><h2>Exploración interactiva</h2></header>
+  <div class="ctl" role="group" aria-label="Edificio">
+    <button class="btn" data-b="A" aria-pressed="true">Edificio A · 16 niveles</button>
+    <button class="btn" data-b="B" aria-pressed="false">Edificio B · 13 niveles</button>
+  </div>
+  <div class="lv" id="levels" role="group" aria-label="Nivel"></div>
+  <div class="xp">
+    <div>
+      <p class="mono mut" id="plan-title" aria-live="polite" style="margin-bottom:8px"></p>
+      <div class="pvt" id="pvt">
+        <button class="btn" id="zo" aria-label="Alejar">−</button><button class="btn" id="zi" aria-label="Acercar">+</button><button class="btn" id="zr">Ajustar</button>
+        <a class="btn" id="p-img" href="#explorar" target="_blank" rel="noopener">Lámina completa ↗</a><a class="btn" id="p-pdf" href="#explorar" target="_blank" rel="noopener">Ver en el PDF ↗</a>
+      </div>
+      <div class="pv" id="pv" tabindex="0" aria-label="Planta del nivel seleccionado: desplázate o arrastra para recorrerla"><div class="pvi" id="pvi"></div></div>
+      <p class="mono mut" style="margin-top:8px">Láminas de planta del anteproyecto (esc. 1:250): cada lámina muestra el conjunto completo. Los círculos marcan los espacios rotulados en el plano. Arrastra para recorrer la lámina y usa + / − para ampliar.</p>
+    </div>
+    <aside class="info" aria-live="polite">
+      <p class="mono mut" id="lv-tag">Nivel</p>
+      <h3 id="lv-name" style="margin-bottom:10px">—</h3>
+      <dl class="lvi"><dt class="mono">Uso</dt><dd id="lv-use">—</dd><dt class="mono">NPT</dt><dd id="lv-npt">—</dd><dt class="mono">Lámina</dt><dd id="lv-sh">—</dd></dl>
+      <div id="spw"><p class="mono mut" id="sp-t">Espacios rotulados · selecciona uno</p>
+        <div class="sp" id="sp"></div>
+        <div id="sel" hidden><p class="mono mut" id="z-tag">Espacio seleccionado</p><h3 id="z-name" style="font-size:1.3rem"></h3><p id="z-desc"></p></div></div>
+    </aside>
+  </div>
+</div></section>
+
+<!-- ========== 05 VIVIENDA Y FLEXIBILIDAD ========== -->
+<section id="vivienda"><div class="wrap">
+  <header class="sh"><span class="n">05</span><h2>Vivienda y flexibilidad</h2></header>
+  <h3>Una vivienda, varios hogares</h3>
+  <p class="mut" style="margin-bottom:18px;max-width:64ch">Tres tipos y varias versiones de cada uno: el color de la planta identifica la versión.</p>
+  <figure class="fg rv"><button class="ph g iso" style="--ar:3.56" data-src="imagenes/presentacion/PRE-GEN-002.jpg" data-thumb="imagenes/presentacion/PRE-GEN-002.jpg" data-code="PRE-GEN-002" data-l="Plantas tipo: tríplex, dúplex y flat"></button></figure>
+  <div class="grid3 rv" style="margin-top:28px">
+    <div><h3>Tríplex</h3><p class="mono mut">3 niveles · 4 a 8 personas</p>
+      <ul class="leg"><li><i style="background:#f2e08a"></i><code>TR-01</code>Sala extendida</li><li><i style="background:#90c8df"></i><code>TR-02</code>Con estudio en el segundo nivel</li><li><i style="background:#d9a4b8"></i><code>TR-03</code>Módulo de producción doméstica</li><li><i style="background:#803f3d"></i><code>TR-04</code>Sin módulo de producción</li></ul></div>
+    <div><h3>Dúplex</h3><p class="mono mut">2 niveles · 3 a 6 personas</p>
+      <ul class="leg"><li><i style="background:#8a9a6b"></i><code>DU-01</code>Producción independiente y balcón</li><li><i style="background:#5b5ae6"></i><code>DU-02</code>Sin módulo de producción</li><li><i style="background:#fe7e00"></i><code>DU-03</code>Sin módulo de producción</li></ul></div>
+    <div><h3>Flat</h3><p class="mono mut">1 nivel · 1 a 4 personas</p>
+      <ul class="leg"><li><i style="background:#f2e08a"></i><code>FL-01</code>Con balcón</li><li><i style="background:#90c8df"></i><code>FL-02</code>Sala ampliada y balcón</li><li><i style="background:#d9a4b8"></i><code>MA-01</code>Compacto con balcón</li></ul></div>
+  </div>
+
+  <h3 class="sub">Módulos de producción</h3>
+  <div class="grid2 rv">
+    <div><h3 style="font-weight:400">Módulo de producción independiente</h3><p>Funciona como estudio personal. El habitante desarrolla servicios profesionales, académicos o digitales sin recibir visitantes.</p></div>
+    <div><h3 style="font-weight:400">Módulo de producción doméstica</h3><p>El habitante trabaja dentro de su vivienda y produce artículos por encargo. Los clientes coordinan por teléfono y reciben los productos mediante entregas externas o en un punto de encuentro.</p></div>
+  </div>
+  <figure class="fg rv" style="margin-top:28px"><button class="ph g lam" style="--ar:5/1" data-src="imagenes/vivienda/VIV-GEN-001.jpg" data-thumb="imagenes/vivienda/VIV-GEN-001.jpg" data-code="VIV-GEN-001" data-l="Planta 5: tipologías DU-01, DU-02, TR-01, TR-02 y TR-03"></button>
+    <figcaption class="mono"><b>En planta</b> · recorte de la planta 5 (esc. 1:250): DU-02, DU-01, TR-01, TR-02, TR-01, TR-03.</figcaption></figure>
+
+  <h3 class="sub">Casas que cambian con el tiempo</h3>
+  <div class="cols">
+    <div class="c5"><p class="mut" style="max-width:40ch">Toda vivienda parte de 8×8 m y crece en módulos de 2×4 m, hasta dos por nivel. Cada hogar elige qué amplía: se vuelve sala, dormitorio, taller o balcón.</p>
+      <p class="mono mut" id="fx-t" style="margin-top:22px">Etapa 1 de 4</p>
+      <input type="range" id="fx" min="1" max="4" value="1" aria-label="Etapa de crecimiento">
+      <p id="fx-d" style="margin-top:10px"></p></div>
+    <div class="c7"><div class="plan"><svg id="fx-svg" viewBox="0 0 400 230" role="img" aria-label="Etapas de crecimiento de la vivienda"></svg></div></div>
+  </div>
+
+  <h3 class="sub">Vivienda con ampliación de la sala</h3>
+  <div class="cols rv">
+    <div class="c8"><figure class="fg"><button class="ph g lam"  data-src="imagenes/tecnico/DET-GEN-001.jpg" data-thumb="imagenes/tecnico/miniaturas/DET-GEN-001.jpg" data-code="DET-GEN-001" data-l="Escantillón arquitectónico: vivienda con ampliación de la sala (módulo de expansión cerrado)"></button><figcaption class="mono">Escantillón arquitectónico — vivienda con ampliación de la sala (módulo de expansión cerrado), esc. 1:20 (lámina L-27). Clic para ampliar.</figcaption></figure></div>
+    <div class="c4"><p class="mono mut" style="margin-bottom:10px">Detalles en la lámina</p>
+      <ul class="rows">
+        <li style="grid-template-columns:2.6rem 1fr"><span class="n">D-02</span><span>Encuentro de pisos sala–ampliación (sin mampara)</span></li>
+        <li style="grid-template-columns:2.6rem 1fr"><span class="n">D-05</span><span>Cocina: encimera de obra e isla con tarja</span></li>
+        <li style="grid-template-columns:2.6rem 1fr"><span class="n">D-06</span><span>Losa aligerada: corte transversal a las viguetas</span></li></ul></div>
+  </div>
+  <div class="grid2 rv" style="margin-top:40px">
+    <figure class="fg"><button class="ph g "  data-src="imagenes/renders/REN-GEN-018.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-018.jpg" data-code="REN-GEN-018" data-l="Dormitorio de vivienda con balcón"></button><figcaption class="mono">Dormitorio de vivienda con balcón</figcaption></figure>
+    <figure class="fg"><button class="ph g "  data-src="imagenes/renders/REN-GEN-017.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-017.jpg" data-code="REN-GEN-017" data-l="Lavandería comunitaria (N7)"></button><figcaption class="mono"><b>N7 · Lavandería comunitaria</b> · conversemos mientras la ropa da vueltas.</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- ========== 06 VISUALIZACIÓN ========== -->
+<section id="visual"><div class="wrap">
+  <header class="sh"><span class="n">06</span><h2>Visualización arquitectónica</h2></header>
+  <div class="ctl" id="gf" role="group" aria-label="Filtrar galería">
+    <button class="btn" data-f="all" aria-pressed="true">Todo</button><button class="btn" data-f="ext" aria-pressed="false">Exteriores</button>
+    <button class="btn" data-f="int" aria-pressed="false">Interiores</button><button class="btn" data-f="col" aria-pressed="false">Espacios colectivos</button>
+  </div>
+  <!-- Galería: cada render es un <button> con data-src (imagen grande, se abre al hacer clic), data-thumb (miniatura ligera de la cuadrícula),
+       data-code (código del archivo), data-cat (ext | int | col, para los filtros) y data-l (descripción / texto alternativo).
+       Para añadir un render: copiar una línea, cambiar las rutas, el código y la descripción, y subir las dos imágenes a imagenes/renders/. -->
+  <div class="grid3" id="gal">
+    <button class="ph g" data-cat="ext" data-src="imagenes/renders/REN-GEN-001.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-001.jpg" data-code="REN-GEN-001" data-l="Vista exterior del conjunto desde la calle"></button>
+    <button class="ph g" data-cat="ext" data-src="imagenes/renders/REN-GEN-002.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-002.jpg" data-code="REN-GEN-002" data-l="Fachada del conjunto desde la vía pública"></button>
+    <button class="ph g" data-cat="ext" data-src="imagenes/renders/REN-GEN-003.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-003.jpg" data-code="REN-GEN-003" data-l="Losa deportiva del barrio (N2) frente a la fachada"></button>
+    <button class="ph g" data-cat="ext" data-src="imagenes/renders/REN-GEN-004.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-004.jpg" data-code="REN-GEN-004" data-l="Espacio público con áreas verdes, pérgola y bicicletero"></button>
+    <button class="ph g" data-cat="ext" data-src="imagenes/renders/REN-GEN-005.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-005.jpg" data-code="REN-GEN-005" data-l="La calle: jardín con espejo de agua y escalera exterior frente al edificio"></button>
+    <button class="ph g" data-cat="ext" data-src="imagenes/renders/REN-GEN-006.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-006.jpg" data-code="REN-GEN-006" data-l="Elevación exterior con circulaciones y escaleras exteriores"></button>
+    <button class="ph g" data-cat="ext" data-src="imagenes/renders/REN-GEN-007.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-007.jpg" data-code="REN-GEN-007" data-l="Detalle de fachada con balcones"></button>
+    <button class="ph g" data-cat="ext" data-src="imagenes/renders/REN-GEN-008.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-008.jpg" data-code="REN-GEN-008" data-l="Pasarela con pérgola entre volúmenes"></button>
+    <button class="ph g" data-cat="col" data-src="imagenes/renders/REN-GEN-009.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-009.jpg" data-code="REN-GEN-009" data-l="N15 · Terraza y huerto común: el barrio remata mirando la ciudad"></button>
+    <button class="ph g" data-cat="col" data-src="imagenes/renders/REN-GEN-010.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-010.jpg" data-code="REN-GEN-010" data-l="Plaza cubierta bajo losa con óculo: la luz y el aire bajan hasta el N4"></button>
+    <button class="ph g" data-cat="col" data-src="imagenes/renders/REN-GEN-011.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-011.jpg" data-code="REN-GEN-011" data-l="Sala de trabajo colectivo"></button>
+    <button class="ph g" data-cat="col" data-src="imagenes/renders/REN-GEN-012.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-012.jpg" data-code="REN-GEN-012" data-l="Sala de trabajo colectivo con gradas y vista al patio"></button>
+    <button class="ph g" data-cat="col" data-src="imagenes/renders/REN-GEN-013.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-013.jpg" data-code="REN-GEN-013" data-l="N13 · Vivero: cultivar juntos en altura"></button>
+    <button class="ph g" data-cat="col" data-src="imagenes/renders/REN-GEN-014.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-014.jpg" data-code="REN-GEN-014" data-l="N4 · Estar residencial: aquí empieza la casa común"></button>
+    <button class="ph g" data-cat="col" data-src="imagenes/renders/REN-GEN-015.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-015.jpg" data-code="REN-GEN-015" data-l="N7 · Parque infantil: ludoteca con parque en doble altura"></button>
+    <button class="ph g" data-cat="col" data-src="imagenes/renders/REN-GEN-016.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-016.jpg" data-code="REN-GEN-016" data-l="Gimnasio"></button>
+    <button class="ph g" data-cat="col" data-src="imagenes/renders/REN-GEN-017.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-017.jpg" data-code="REN-GEN-017" data-l="N7 · Lavandería comunitaria: conversemos mientras la ropa da vueltas"></button>
+    <button class="ph g" data-cat="col" data-src="imagenes/renders/REN-GEN-019.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-019.jpg" data-code="REN-GEN-019" data-l="El estar: cada recorrido remata en un estar con servicios, abierto al vacío y a los vecinos"></button>
+    <button class="ph g" data-cat="int" data-src="imagenes/renders/REN-GEN-018.jpg" data-thumb="imagenes/renders/miniaturas/REN-GEN-018.jpg" data-code="REN-GEN-018" data-l="Dormitorio de vivienda con balcón"></button>
+  </div>
+  <h3 style="margin-top:56px">Video</h3>
+  <figure class="fg"><video class="vid" controls preload="metadata" playsinline poster="imagenes/videos/VID-GEN-001.jpg"><source src="imagenes/videos/VID-GEN-001.mp4" type="video/mp4">Tu navegador no reproduce este video.</video>
+    <figcaption class="mono"><b>VID-GEN-001</b> · Fachada del conjunto, time-lapse (10 s)</figcaption></figure>
+  <dialog id="lb"><form method="dialog" style="text-align:right"><button class="btn">Cerrar ✕</button></form><div id="lb-c"></div></dialog>
+</div></section>
+
+<!-- ========== 07 DESARROLLO TÉCNICO ========== -->
+<section id="tecnico"><div class="wrap">
+  <header class="sh"><span class="n">07</span><h2>Desarrollo técnico</h2></header>
+  <div class="tb"><div class="tbh"><span class="n">7.1</span><h3>Planos de proyecto</h3></div>
+    <div class="grid3 rv">
+      <figure class="fg"><button class="ph g lam wide2"  data-src="imagenes/planos/PLA-GEN-016.jpg" data-thumb="imagenes/planos/miniaturas/PLA-GEN-016.jpg" data-code="PLA-GEN-016" data-l="L-21 · Planta 1 (proyecto)"></button><figcaption class="mono">L-21 · Planta 1 (proyecto)</figcaption></figure>
+      <figure class="fg"><button class="ph g lam wide2"  data-src="imagenes/planos/PLA-GEN-017.jpg" data-thumb="imagenes/planos/miniaturas/PLA-GEN-017.jpg" data-code="PLA-GEN-017" data-l="L-22 · Planta 2 (proyecto)"></button><figcaption class="mono">L-22 · Planta 2 (proyecto)</figcaption></figure>
+      <figure class="fg"><button class="ph g lam wide2"  data-src="imagenes/planos/PLA-GEN-018.jpg" data-thumb="imagenes/planos/miniaturas/PLA-GEN-018.jpg" data-code="PLA-GEN-018" data-l="L-23 · Planta 4 (proyecto)"></button><figcaption class="mono">L-23 · Planta 4 (proyecto)</figcaption></figure>
+      <figure class="fg"><button class="ph g lam wide2"  data-src="imagenes/planos/PLA-GEN-019.jpg" data-thumb="imagenes/planos/miniaturas/PLA-GEN-019.jpg" data-code="PLA-GEN-019" data-l="L-24 · Planta 5 (proyecto)"></button><figcaption class="mono">L-24 · Planta 5 (proyecto)</figcaption></figure>
+      <figure class="fg"><button class="ph g lam wide2"  data-src="imagenes/planos/PLA-GEN-020.jpg" data-thumb="imagenes/planos/miniaturas/PLA-GEN-020.jpg" data-code="PLA-GEN-020" data-l="L-25 · Planta 6 (proyecto)"></button><figcaption class="mono">L-25 · Planta 6 (proyecto)</figcaption></figure>
+    </div>
+    <p class="mono mut cap2">Láminas del documento <a href="#docs">Proyecto completo</a> (sección 08). Clic en una lámina para ampliarla.</p></div>
+  <div class="tb"><div class="tbh"><span class="n">7.2</span><h3>Planos de anteproyecto</h3></div>
+    <p class="mono mut" style="margin-bottom:16px">Plantas de sótano a nivel 14 en la <a href="#explorar">exploración interactiva</a> (sección 04). Cortes y elevaciones:</p>
+    <div class="grid3 rv">
+      <figure class="fg"><button class="ph g lam"  data-src="imagenes/cortes/COR-GEN-001.jpg" data-thumb="imagenes/cortes/miniaturas/COR-GEN-001.jpg" data-code="COR-GEN-001" data-l="L-15 · Corte transversal"></button><figcaption class="mono">L-15 · Corte transversal</figcaption></figure>
+      <figure class="fg"><button class="ph g lam"  data-src="imagenes/cortes/COR-GEN-002.jpg" data-thumb="imagenes/cortes/miniaturas/COR-GEN-002.jpg" data-code="COR-GEN-002" data-l="L-16 · Corte transversal"></button><figcaption class="mono">L-16 · Corte transversal</figcaption></figure>
+      <figure class="fg"><button class="ph g lam"  data-src="imagenes/cortes/COR-GEN-003.jpg" data-thumb="imagenes/cortes/miniaturas/COR-GEN-003.jpg" data-code="COR-GEN-003" data-l="L-17 · Corte longitudinal"></button><figcaption class="mono">L-17 · Corte longitudinal</figcaption></figure>
+      <figure class="fg"><button class="ph g lam"  data-src="imagenes/cortes/ELE-GEN-001.jpg" data-thumb="imagenes/cortes/miniaturas/ELE-GEN-001.jpg" data-code="ELE-GEN-001" data-l="L-18 · Elevaciones"></button><figcaption class="mono">L-18 · Elevaciones</figcaption></figure>
+      <figure class="fg"><button class="ph g lam"  data-src="imagenes/cortes/ELE-GEN-002.jpg" data-thumb="imagenes/cortes/miniaturas/ELE-GEN-002.jpg" data-code="ELE-GEN-002" data-l="L-19 · Elevaciones"></button><figcaption class="mono">L-19 · Elevaciones</figcaption></figure>
+    </div></div>
+  <div class="tb"><div class="tbh"><span class="n">7.3</span><h3>Detalles constructivos</h3></div>
+    <div class="grid2 rv">
+      <figure class="fg"><button class="ph g lam"  data-src="imagenes/cortes/COR-GEN-004.jpg" data-thumb="imagenes/cortes/miniaturas/COR-GEN-004.jpg" data-code="COR-GEN-004" data-l="L-26 · Corte A-A y detalle de umbral (proyecto, esc. 1:75)"></button><figcaption class="mono">L-26 · Corte A-A y detalle de umbral (proyecto, esc. 1:75)</figcaption></figure>
+      <figure class="fg"><button class="ph g lam"  data-src="imagenes/tecnico/DET-GEN-001.jpg" data-thumb="imagenes/tecnico/miniaturas/DET-GEN-001.jpg" data-code="DET-GEN-001" data-l="L-27 · Escantillón arquitectónico de la vivienda con ampliación (esc. 1:20)"></button><figcaption class="mono">L-27 · Escantillón arquitectónico de la vivienda con ampliación (esc. 1:20)</figcaption></figure>
+    </div></div>
+  <div class="tb"><div class="tbh"><span class="n">7.4</span><h3>Axonometrías técnicas</h3></div>
+    <div class="grid4 rv">
+      <figure class="fg"><button class="ph g iso"  data-src="imagenes/axonometrias/AXO-GEN-001.jpg" data-thumb="imagenes/axonometrias/miniaturas/AXO-GEN-001.jpg" data-code="AXO-GEN-001" data-l="Isometría 1"></button><figcaption class="mono">Isometría 1</figcaption></figure>
+      <figure class="fg"><button class="ph g iso"  data-src="imagenes/axonometrias/AXO-GEN-002.jpg" data-thumb="imagenes/axonometrias/miniaturas/AXO-GEN-002.jpg" data-code="AXO-GEN-002" data-l="Isometría 2"></button><figcaption class="mono">Isometría 2</figcaption></figure>
+      <figure class="fg"><button class="ph g iso"  data-src="imagenes/axonometrias/AXO-GEN-003.jpg" data-thumb="imagenes/axonometrias/miniaturas/AXO-GEN-003.jpg" data-code="AXO-GEN-003" data-l="Isometría 3"></button><figcaption class="mono">Isometría 3</figcaption></figure>
+      <figure class="fg"><button class="ph g iso"  data-src="imagenes/axonometrias/AXO-GEN-004.jpg" data-thumb="imagenes/axonometrias/miniaturas/AXO-GEN-004.jpg" data-code="AXO-GEN-004" data-l="Isometría 4"></button><figcaption class="mono">Isometría 4</figcaption></figure>
+    </div></div>
+  <div class="tb"><div class="tbh"><span class="n">7.5</span><h3>Materialidad · la materia del barrio</h3></div>
+    <div class="mat rv">
+      <div><i style="background:#8b8a85"></i><b>Concreto aparente</b><span>Losas, núcleos y umbrales</span></div>
+      <div><i style="background:#b5402c"></i><b>Acero pintado</b><span>Cerchas y puentes con escalera</span></div>
+      <div><i style="background:#c27a54"></i><b>Ladrillo</b><span>Cierres de las barras</span></div>
+      <div><i style="background:#a9c7cf"></i><b>Vidrio</b><span>Estares, vivero y terraza</span></div>
+    </div>
+    <p class="mono mut cap2">Pocos materiales, a la vista: la estructura es el acabado.</p></div>
+</div></section>
+
+<!-- ========== 08 DOCUMENTACIÓN ========== -->
+<section id="docs"><div class="wrap">
+  <header class="sh"><span class="n">08</span><h2>Documentación</h2></header>
+  <!-- Para añadir un documento: copiar una fila <li>, cambiar data-file, data-t y las rutas (relativas a index.html; los espacios del nombre se escriben %20). -->
+  <ul class="rows" id="docl">
+    <li data-file="documentos/ANTEPROYECTO_COMPLETO.pdf" data-t="Anteproyecto completo"><span class="n">8.1</span><span>Anteproyecto completo</span><span><button class="btn v">Ver</button> <a class="btn o" href="documentos/ANTEPROYECTO_COMPLETO.pdf" target="_blank" rel="noopener">Nueva pestaña ↗</a> <a class="btn d" href="documentos/ANTEPROYECTO_COMPLETO.pdf" download>Descargar</a></span></li>
+    <li data-file="documentos/PROYECTO_COMPLETO.pdf" data-t="Proyecto completo"><span class="n">8.2</span><span>Proyecto completo</span><span><button class="btn v">Ver</button> <a class="btn o" href="documentos/PROYECTO_COMPLETO.pdf" target="_blank" rel="noopener">Nueva pestaña ↗</a> <a class="btn d" href="documentos/PROYECTO_COMPLETO.pdf" download>Descargar</a></span></li>
+    <li data-file="documentos/UGARTE%2026.pdf" data-t="UGARTE 26 · Presentación individual final"><span class="n">8.3</span><span>UGARTE 26 · Presentación individual final</span><span><button class="btn v">Ver</button> <a class="btn o" href="documentos/UGARTE%2026.pdf" target="_blank" rel="noopener">Nueva pestaña ↗</a> <a class="btn d" href="documentos/UGARTE%2026.pdf" download>Descargar</a></span></li>
+  </ul>
+  <div class="viewer" id="viewer" aria-live="polite"><p class="mono">Visor PDF — selecciona un documento</p></div>
+</div></section>
+</main>
+
+<footer><div class="wrap cols">
+  <p class="c8 mono">Conjunto Residencial Ugarte 26 · Bruno Zumarán Medina · Taller VII de Arquitectura · UCSP · Arequipa, Perú · 2026</p>
+  <p class="c4 mono">Presentación individual final · 10 / 12 / 2026</p>
+</div></footer>
+
+<script>
+document.documentElement.classList.add('js');
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+
+/* ---------- Exploración interactiva de plantas ----------
+   LV: [código, nombre, uso, NPT (m), página de la lámina en ANTEPROYECTO_COMPLETO.pdf]
+   La imagen de cada lámina es imagenes/planos/PLA-GEN-<página>.jpg.
+   PINS: espacios rotulados en cada lámina (posición en % de la imagen). Para añadir uno: {n:'Nombre',x:%,y:%,d:'descripción opcional'}. */
+const BUILDINGS={A:14,B:13};              // niveles con lámina de planta disponibles
+const LV=[['S1','Sótano 1','Estacionamiento','−0.90',1],['01','Nivel 1','Minimarket · 8 locales · acceso','+2.85',2],['02','Nivel 2','Coworking vecinal · SUM · oficinas · losa deportiva','+6.35',3],['03','Nivel 3','Oficinas','+9.85',4],
+['04','Nivel 4','Comercio de barrio · estares residenciales','+12.85',5],['05','Nivel 5','Tríplex','+15.85',6],['06','Nivel 6','Tríplex','+18.85',7],['07','Nivel 7','Estar · ludoteca infantil · lavandería comunitaria · cuartos de alquiler','+21.85',8],
+['08','Nivel 8','Dúplex','+24.85',9],['09','Nivel 9','Dúplex','+27.85',10],['10','Nivel 10','Talleres de cocina, carpintería y arte','+30.85',11],['11','Nivel 11','Flats','+33.85',12],
+['12','Nivel 12','Flats','+36.85',13],['13','Nivel 13','Vivero','+39.85',14],['14','Nivel 14','Flats','+42.85',15]];
+const PINS={"1":[{"n":"Cuarto de bombas","x":13.96,"y":88.28}],"2":[{"n":"Cuarto eléctrico","x":65.66,"y":30.91},{"n":"Control de acceso","x":69.47,"y":30.91},{"n":"Depósito de mantenimiento","x":27.55,"y":40.59},{"n":"Minimarket","x":29.4,"y":54.58},{"n":"Comercio","x":38.97,"y":54.58},{"n":"Comercio","x":42.78,"y":54.58},{"n":"Comercio","x":46.64,"y":54.58},{"n":"Comercio","x":54.22,"y":54.58},{"n":"Comercio","x":58.06,"y":54.58},{"n":"Comercio","x":61.86,"y":54.58},{"n":"Comercio","x":35.19,"y":54.58},{"n":"Comercio","x":73.22,"y":54.58},{"n":"Comercio","x":59.05,"y":78.96},{"n":"Comercio","x":50.42,"y":78.96},{"n":"Comercio","x":42.82,"y":79.26},{"n":"Núcleo de ascensores y escalera protegida","x":23.18,"y":55.89},{"n":"Núcleo de ascensores y escalera protegida","x":66.19,"y":55.86},{"n":"Baños públicos","x":50.4,"y":56.87},{"n":"Ingreso al conjunto","x":64.74,"y":67.11},{"n":"Ingreso al conjunto","x":32.49,"y":66.52},{"n":"Ingreso al conjunto","x":46.64,"y":79.91},{"n":"Plaza pública","x":48.55,"y":66.31},{"n":"Espejo de agua","x":77.05,"y":67.11},{"n":"Espejo de agua","x":27.61,"y":70.77},{"n":"Juegos","x":67.53,"y":73.2},{"n":"Ciclo parqueo","x":77.07,"y":77.63},{"n":"Restaurante","x":37.15,"y":78.4},{"n":"Oficina de arquitectura","x":54.22,"y":78.9},{"n":"Recepción","x":62.83,"y":79.79},{"n":"Quiosco","x":65.54,"y":79.76}],"3":[{"n":"Losa deportiva","x":44.52,"y":43.98},{"n":"SUM / salón de eventos","x":40.65,"y":58.59},{"n":"Oficinas","x":29.38,"y":58.77},{"n":"Oficinas","x":44.56,"y":81.75},{"n":"Oficinas","x":58.84,"y":82.79},{"n":"Oficinas","x":52.35,"y":82.91},{"n":"Coworking vecinal","x":55.96,"y":58.77},{"n":"Área de descanso","x":61.86,"y":60.61},{"n":"Batería de baños","x":50.21,"y":60.73},{"n":"Salas de reunión","x":35.17,"y":81.37},{"n":"Núcleo de ascensores y escalera protegida","x":23.56,"y":60.7},{"n":"Núcleo de ascensores y escalera protegida","x":65.48,"y":60.61}],"5":[{"n":"Estar residencial","x":35.95,"y":52.41},{"n":"Estar residencial","x":58.82,"y":76.65},{"n":"Núcleo de ascensores y escalera protegida","x":22.66,"y":54.67},{"n":"Núcleo de ascensores y escalera protegida","x":64.68,"y":54.73}],"6":[{"n":"Gestión y administración","x":29.23,"y":50.42},{"n":"Núcleo de ascensores y escalera protegida","x":23.62,"y":52.65},{"n":"Núcleo de ascensores y escalera protegida","x":65.6,"y":52.71},{"n":"Módulo de producción independiente","x":38.89,"y":49.06,"d":"Funciona como estudio personal. El habitante desarrolla servicios profesionales, académicos o digitales sin recibir visitantes."},{"n":"Módulo de producción doméstica","x":54.3,"y":48.64,"d":"El habitante trabaja dentro de su vivienda y produce artículos por encargo. Los clientes coordinan por teléfono y reciben los productos mediante entregas externas o en un punto de encuentro."}],"14":[{"n":"Huertos comunitarios","x":34.51,"y":26.8},{"n":"Vivero residencial","x":55.71,"y":27.97}],"15":[{"n":"Gimnasio residencial","x":51.94,"y":83.32},{"n":"Estar al aire libre","x":67.2,"y":83.32}]};
+let B='A',L=1,Z=null,zoom=1;
+const pad3=n=>String(n).padStart(3,'0');
+function levels(){
+  const w=$('#levels');w.innerHTML='';
+  LV.slice(0,BUILDINGS[B]+1).forEach((l,i)=>{const b=document.createElement('button');b.className='btn';b.textContent=l[0];b.setAttribute('aria-pressed',i===L);b.setAttribute('aria-label',l[1]+' · '+l[2]);b.onclick=()=>{L=i;Z=null;zoom=1;draw()};w.append(b)});
+}
+function setZoom(z){zoom=Math.max(1,Math.min(4,z));$('#pvi').style.width=(zoom*100)+'%'}
+function draw(){
+  const l=LV[L],pg=l[4],pins=PINS[pg]||[],f=`imagenes/planos/PLA-GEN-${pad3(pg)}.jpg`;
+  $('#plan-title').textContent=`Edificio ${B} · ${l[1]} · NPT ${l[3]}`;
+  $$('#levels .btn').forEach((b,i)=>b.setAttribute('aria-pressed',i===L));
+  $('#lv-tag').textContent=`Edificio ${B} · ${B==='A'?'16':'13'} niveles`;
+  $('#lv-name').textContent=l[1];$('#lv-use').textContent=l[2];$('#lv-npt').textContent=l[3]+' m';
+  $('#lv-sh').textContent=`L-${String(pg-1).padStart(2,'0')} · página ${pg} del anteproyecto`;
+  $('#p-img').href=f;$('#p-pdf').href=`documentos/ANTEPROYECTO_COMPLETO.pdf#page=${pg}`;
+  $('#pvi').innerHTML=`<img src="${f}" alt="Lámina de planta: ${l[1]} · ${l[2]}" decoding="async">`+pins.map((p,i)=>`<button class="pin${Z===p.n?' on':''}" data-i="${i}" style="left:${p.x}%;top:${p.y}%" title="${p.n}" aria-label="${p.n}" aria-pressed="${Z===p.n}"></button>`).join('');
+  setZoom(zoom);
+  const g={};pins.forEach(p=>g[p.n]=(g[p.n]||0)+1);
+  $('#spw').hidden=!pins.length;
+  $('#sp').innerHTML=Object.keys(g).map(n=>`<button class="btn" data-n="${n}" aria-pressed="${Z===n}">${n}${g[n]>1?`<small>×${g[n]}</small>`:''}</button>`).join('');
+  const p=pins.find(q=>q.n===Z);
+  $('#sel').hidden=!p;
+  if(p){$('#z-name').textContent=p.n;$('#z-desc').textContent=p.d||'';$('#z-desc').hidden=!p.d}
+}
+function pick(n){Z=(Z===n?null:n);draw()}
+$('#pv').addEventListener('click',e=>{const t=e.target.closest('.pin');if(!t||$('#pv').dataset.moved==='1')return;const p=(PINS[LV[L][4]]||[])[+t.dataset.i];if(p)pick(p.n)});
+$('#sp').addEventListener('click',e=>{const t=e.target.closest('[data-n]');if(t)pick(t.dataset.n)});
+$('#zi').onclick=()=>setZoom(zoom+.5);$('#zo').onclick=()=>setZoom(zoom-.5);$('#zr').onclick=()=>{setZoom(1);$('#pv').scrollTo(0,0)};
+// arrastrar para recorrer la lámina
+(()=>{const v=$('#pv');let d=null;
+  v.addEventListener('pointerdown',e=>{if(e.pointerType==='touch'||e.target.closest('.pin'))return;d={x:e.clientX,y:e.clientY,sl:v.scrollLeft,st:v.scrollTop};v.dataset.moved='0';v.classList.add('drag');v.setPointerCapture(e.pointerId)});
+  v.addEventListener('pointermove',e=>{if(!d)return;const dx=e.clientX-d.x,dy=e.clientY-d.y;if(Math.abs(dx)+Math.abs(dy)>4)v.dataset.moved='1';v.scrollLeft=d.sl-dx;v.scrollTop=d.st-dy});
+  const end=()=>{d=null;v.classList.remove('drag');setTimeout(()=>v.dataset.moved='0',0)};v.addEventListener('pointerup',end);v.addEventListener('pointercancel',end);})();
+$$('[data-b]').forEach(b=>b.onclick=()=>{B=b.dataset.b;L=Math.min(L,BUILDINGS[B]);Z=null;zoom=1;$$('[data-b]').forEach(x=>x.setAttribute('aria-pressed',x===b));levels();draw()});
+levels();draw();
+
+/* ---------- Crecimiento de la vivienda (8×8 m + módulos de 2×4 m) ---------- */
+const fx=$('#fx');
+const FXD=['Base · 64 m². Planta de 8×8 m: lo que se entrega, con 2 módulos posibles.','+1 módulo de 2×4 m · 72 m². Se vuelve sala, dormitorio, taller o balcón.','+2 módulos · 80 m². Cada hogar elige qué amplía. Tope: 16 m².','Se repite en cada nivel. Tríplex 240 m², dúplex 160 m², flat 80 m².'];
+function flex(){
+  const n=+fx.value;$('#fx-t').textContent=`Etapa ${n} de 4`;$('#fx-d').textContent=FXD[n-1];
+  const sq=(x,y,k)=>`<rect x="${x}" y="${y}" width="${8*k}" height="${8*k}" fill="var(--ink)"/>`;
+  const md=(x,y,k,on)=>`<rect x="${x}" y="${y}" width="${2*k}" height="${4*k}" fill="${on?'var(--acc)':'none'}" stroke="${on?'var(--acc)':'var(--mut)'}" stroke-dasharray="${on?0:'3 3'}"/>`;
+  let s='';
+  if(n<4){const k=18,x=90,y=40,m=n-1;s=sq(x,y,k)+md(x+8*k,y,k,m>=1)+md(x+8*k,y+4*k,k,m>=2)+`<text class="zl" x="${x+4*k}" y="${y+4*k+4}" style="fill:#f4f1ea">8 × 8 m</text><text class="zl" x="${x+9*k}" y="${y+8*k+22}">2 × 4 m</text>`}
+  else{const k=8,x=120;for(let i=0;i<3;i++){const y=14+i*(8*k+10);s+=sq(x,y,k)+md(x+8*k,y,k,true)+md(x+8*k,y+4*k,k,true)}s+=`<text class="zl" x="${x+4*k}" y="${14+4*k+4}" style="fill:#f4f1ea">3 niveles</text>`}
+  $('#fx-svg').innerHTML=s;
+}
+fx.oninput=flex;flex();
+
+/* ---------- Galería + lightbox ---------- */
+$$('#gf .btn').forEach(b=>b.onclick=()=>{$$('#gf .btn').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $$('#gal .g').forEach(g=>g.hidden=b.dataset.f!=='all'&&g.dataset.cat!==b.dataset.f)});
+$$('.g').forEach(g=>{
+  const th=g.dataset.thumb||g.dataset.src;
+  if(th)g.innerHTML=`<img src="${th}" alt="${g.dataset.l}" loading="lazy" decoding="async">`;
+  g.onclick=()=>{
+    const cap=`<p class="mono mut lbcap">${g.dataset.code?g.dataset.code+' · ':''}${g.dataset.l}${g.dataset.src?` &nbsp;<a href="${g.dataset.src}" target="_blank" rel="noopener">Abrir en pestaña nueva ↗</a>`:''}</p>`;
+    $('#lb-c').innerHTML=g.dataset.src?`<img src="${g.dataset.src}" alt="${g.dataset.l}">${cap}`:'';
+    $('#lb').showModal();
+  };
+});
+// cerrar el visor al hacer clic fuera de la imagen
+$('#lb').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
+
+/* ---------- Documentos / visor PDF ----------
+   Cada <li> de #docl define data-file (ruta relativa a index.html, p. ej. documentos/NOMBRE.pdf) y data-t (título).
+   «Ver» abre el PDF en el visor integrado; «Nueva pestaña» y «Descargar» usan la misma ruta. Sin data-file la fila queda pendiente. */
+const viewer=$('#viewer');
+$$('#docl li').forEach(li=>{
+  const f=li.dataset.file,t=li.dataset.t,v=$('.v',li);
+  $$('.d,.o',li).forEach(a=>{if(f){a.href=f;a.removeAttribute('aria-disabled')}});
+  v.setAttribute('aria-pressed','false');
+  v.onclick=()=>{
+    $$('#docl .v').forEach(x=>x.setAttribute('aria-pressed',x===v));
+    if(!f)return;
+    viewer.innerHTML=`<div class="vw"><div class="vbar"><span class="mono">${t}</span><span class="vact"><a class="btn" href="${f}" target="_blank" rel="noopener">Abrir en pestaña nueva ↗</a> <a class="btn" href="${f}" download>Descargar</a></span></div><iframe src="${f}" title="${t}"></iframe><p class="mono mut vnote">Si tu navegador no muestra el PDF aquí (ocurre en algunos móviles), ábrelo en una pestaña nueva.</p></div>`;
+    viewer.scrollIntoView({block:'start'});
+  };
+});
+
+/* ---------- Nav activa + aparición suave ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('nav a').forEach(a=>{if(a.getAttribute('href')==='#'+e.target.id)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}),{rootMargin:'-45% 0px -50% 0px'});
+$$('main section').forEach(s=>io.observe(s));
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.08});
+$$('.rv').forEach(r=>ro.observe(r));
+</script>
+</body>
+</html>
